@@ -1,0 +1,28 @@
+Python: 3.12.10
+SQLite: 3.49.1
+Group order: primary-only -> with-index
+Ratings: 100000
+Unique user requests per group: 943
+Total requests per group: 4715
+Passes over all users: 5
+User order seed: 42
+Import: executemany in one transaction for each group.
+Warm-up queries: 0
+Index build and commit: 71.899500 ms
+Index build and commit (ns): 71899500
+Query results match: yes (94300 rows in order)
+First indexed win including build: 1020
+Indexed faster from this request count through the last measured count: 1020
+Requests | Primary only (ms) | Build + indexed queries (ms) | Saved (ms)
+       1 |          0.888700 |                    72.066800 | -71.178100
+       6 |          1.986200 |                    72.351300 | -70.365100
+     100 |         12.682100 |                    75.508900 | -62.826800
+     943 |         98.796100 |                   104.060400 |  -5.264300
+    1886 |        193.812400 |                   133.119400 |  60.693000
+    2829 |        297.166700 |                   162.304100 | 134.862600
+    3772 |        397.819200 |                   198.098100 | 199.721100
+    4715 |        500.791200 |                   228.398100 | 272.393100
+primary-only plan: SEARCH ratings USING INDEX sqlite_autoindex_ratings_1 (user_id=?)
+primary-only plan: USE TEMP B-TREE FOR ORDER BY
+with-index plan: SEARCH ratings USING COVERING INDEX idx_ratings_user_recent (user_id=?)
+Per-request measurements: data\cumulative-formal-seed42\03\requests.csv

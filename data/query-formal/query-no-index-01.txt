@@ -1,0 +1,9 @@
+SQLite version: 3.49.1
+Database: D:\系统优化项目二\data\query-no-index-01.sqlite3
+Imported 100,000 rows in 151.07 ms (parse time excluded).
+Each round: 943 user queries, 18860 rows.
+Query round times (ms): 83.65, 82.19, 85.10, 77.00, 80.02
+Median query round: 82.19 ms.
+Query result SHA-256: 4d5098317ada0158eb4e7a33782ce1a413f0ffa689af4fdbe3e77b2cb5375c2c
+Query plan: SEARCH ratings USING INDEX sqlite_autoindex_ratings_1 (user_id=?)
+Query plan: USE TEMP B-TREE FOR ORDER BY

@@ -1,0 +1,9 @@
+SQLite version: 3.49.1
+Database: D:\系统优化项目二\data\query-with-index-01.sqlite3
+Imported 100,000 rows in 142.83 ms (parse time excluded).
+Built index in 62.00 ms.
+Each round: 943 user queries, 18860 rows.
+Query round times (ms): 32.27, 35.36, 36.23, 31.80, 29.14
+Median query round: 32.27 ms.
+Query result SHA-256: 4d5098317ada0158eb4e7a33782ce1a413f0ffa689af4fdbe3e77b2cb5375c2c
+Query plan: SEARCH ratings USING COVERING INDEX idx_ratings_user_recent (user_id=?)

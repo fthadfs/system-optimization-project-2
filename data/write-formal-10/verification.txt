@@ -1,0 +1,21 @@
+PASS write-row-01.sqlite3: 100000 rows match u.data
+PASS write-batch-01.sqlite3: 100000 rows match u.data
+PASS write-row-02.sqlite3: 100000 rows match u.data
+PASS write-batch-02.sqlite3: 100000 rows match u.data
+PASS write-row-03.sqlite3: 100000 rows match u.data
+PASS write-batch-03.sqlite3: 100000 rows match u.data
+PASS write-row-04.sqlite3: 100000 rows match u.data
+PASS write-batch-04.sqlite3: 100000 rows match u.data
+PASS write-row-05.sqlite3: 100000 rows match u.data
+PASS write-batch-05.sqlite3: 100000 rows match u.data
+PASS write-row-06.sqlite3: 100000 rows match u.data
+PASS write-batch-06.sqlite3: 100000 rows match u.data
+PASS write-row-07.sqlite3: 100000 rows match u.data
+PASS write-batch-07.sqlite3: 100000 rows match u.data
+PASS write-row-08.sqlite3: 100000 rows match u.data
+PASS write-batch-08.sqlite3: 100000 rows match u.data
+PASS write-row-09.sqlite3: 100000 rows match u.data
+PASS write-batch-09.sqlite3: 100000 rows match u.data
+PASS write-row-10.sqlite3: 100000 rows match u.data
+PASS write-batch-10.sqlite3: 100000 rows match u.data
+All 20 databases match the 100000 source records.
